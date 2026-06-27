@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d0" for="edge" attr.name="edge_weight" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="Aristotle university of thessaloniki" />
+    <node id="International Hellenic University" />
+    <node id="Aristotle University of Thessaloniki" />
+    <node id="University of Ioannina" />
+    <node id="University of Macedonia" />
+    <node id="Aristotle University" />
+    <edge source="Aristotle university of thessaloniki" target="International Hellenic University">
+      <data key="d0">tensor([0.7107])</data>
+    </edge>
+    <edge source="Aristotle university of thessaloniki" target="University of Ioannina">
+      <data key="d0">tensor([0.7285])</data>
+    </edge>
+    <edge source="Aristotle university of thessaloniki" target="University of Macedonia">
+      <data key="d0">tensor([0.7570])</data>
+    </edge>
+    <edge source="International Hellenic University" target="Aristotle University of Thessaloniki">
+      <data key="d0">tensor([0.7107])</data>
+    </edge>
+    <edge source="International Hellenic University" target="University of Ioannina">
+      <data key="d0">tensor([0.6628])</data>
+    </edge>
+    <edge source="International Hellenic University" target="Aristotle University">
+      <data key="d0">tensor([0.7107])</data>
+    </edge>
+    <edge source="International Hellenic University" target="University of Macedonia">
+      <data key="d0">tensor([0.7740])</data>
+    </edge>
+    <edge source="Aristotle University of Thessaloniki" target="University of Ioannina">
+      <data key="d0">tensor([0.7285])</data>
+    </edge>
+    <edge source="Aristotle University of Thessaloniki" target="University of Macedonia">
+      <data key="d0">tensor([0.7570])</data>
+    </edge>
+    <edge source="University of Ioannina" target="University of Macedonia">
+      <data key="d0">tensor([0.6766])</data>
+    </edge>
+    <edge source="University of Ioannina" target="Aristotle University">
+      <data key="d0">tensor([0.7285])</data>
+    </edge>
+    <edge source="University of Macedonia" target="Aristotle University">
+      <data key="d0">tensor([0.7570])</data>
+    </edge>
+  </graph>
+</graphml>
